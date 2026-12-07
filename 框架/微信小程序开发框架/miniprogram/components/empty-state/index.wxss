@@ -1,0 +1,28 @@
+.empty {
+  padding: 56rpx 24rpx;
+  text-align: center;
+}
+
+.empty__mark {
+  width: 72rpx;
+  height: 72rpx;
+  margin: 0 auto 20rpx;
+  border: 8rpx solid #dbeafe;
+  border-radius: 50%;
+  background: #eff6ff;
+}
+
+.empty__title {
+  color: #1f2a37;
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 42rpx;
+}
+
+.empty__description {
+  max-width: 440rpx;
+  margin: 8rpx auto 0;
+  color: #697386;
+  font-size: 24rpx;
+  line-height: 36rpx;
+}

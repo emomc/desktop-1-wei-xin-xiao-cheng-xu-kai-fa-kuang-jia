@@ -1,0 +1,26 @@
+<view class="page home">
+  <view class="hero section">
+    <view class="hero__eyebrow">Native Starter</view>
+    <view class="hero__title">微信小程序开发框架</view>
+    <view class="hero__desc">一个干净、可扩展、适合继续做业务的小程序起点。</view>
+    <button class="primary-button hero__button" bindtap="refreshTime">刷新状态</button>
+  </view>
+
+  <ui-card title="当前状态" subtitle="确认框架已经正常运行">
+    <view class="status-row">
+      <text class="status-row__label">更新时间</text>
+      <text class="status-row__value">{{now}}</text>
+    </view>
+  </ui-card>
+
+  <view class="feature-list">
+    <ui-card
+      wx:for="{{featureList}}"
+      wx:key="title"
+      title="{{item.title}}"
+      subtitle="{{item.description}}"
+    >
+      <view class="feature-meta">已就绪</view>
+    </ui-card>
+  </view>
+</view>

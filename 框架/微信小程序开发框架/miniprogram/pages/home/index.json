@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "ui-card": "../../components/ui-card/index"
+  }
+}

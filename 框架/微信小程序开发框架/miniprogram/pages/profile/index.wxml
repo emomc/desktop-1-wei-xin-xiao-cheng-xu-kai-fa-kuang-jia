@@ -1,0 +1,13 @@
+<view class="page profile">
+  <ui-card wx:if="{{userInfo}}" title="{{userInfo.nickName}}" subtitle="{{userInfo.role}}">
+    <button class="secondary-button" bindtap="clearUser">清除缓存用户</button>
+  </ui-card>
+
+  <ui-card wx:else title="用户模块" subtitle="这里预留登录和用户资料能力">
+    <empty-state
+      title="尚未缓存用户"
+      description="点击按钮写入一份模拟用户数据，方便验证 storage 封装。"
+    />
+    <button class="primary-button" bindtap="useMockUser">写入模拟用户</button>
+  </ui-card>
+</view>

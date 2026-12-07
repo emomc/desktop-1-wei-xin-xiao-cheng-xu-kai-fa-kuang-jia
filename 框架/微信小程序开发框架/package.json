@@ -1,0 +1,16 @@
+{
+  "name": "wechat-miniprogram-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A practical native WeChat Mini Program starter.",
+  "scripts": {
+    "check:json": "node scripts/check-json.js"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "starter"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}

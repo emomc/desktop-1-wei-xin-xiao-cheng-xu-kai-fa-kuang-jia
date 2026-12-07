@@ -1,0 +1,28 @@
+.card {
+  overflow: hidden;
+  border: 1rpx solid #e5e7eb;
+  border-radius: 8rpx;
+  background: #ffffff;
+}
+
+.card__header {
+  padding: 28rpx 28rpx 0;
+}
+
+.card__title {
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 44rpx;
+}
+
+.card__subtitle {
+  margin-top: 6rpx;
+  color: #697386;
+  font-size: 24rpx;
+  line-height: 34rpx;
+}
+
+.card__body {
+  padding: 28rpx;
+}
